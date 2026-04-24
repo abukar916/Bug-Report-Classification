@@ -1,0 +1,33 @@
+Requirements
+Python 3.8 or later is required. 
+
+Required packages:
+
+pandas==1.5.3
+numpy==1.23.5
+scikit-learn==1.2.2
+nltk==3.8.1
+scipy==1.10.1
+
+Installation
+Install all packages at once:
+
+pip install -r requirements.txt
+
+Or install individually:
+
+pip install pandas==1.5.3
+pip install numpy==1.23.5
+pip install scikit-learn==1.2.2
+pip install nltk==3.8.1
+pip install scipy==1.10.1
+
+Dataset Files
+Place the following CSV files in the same directory as the scripts:
+
+pytorch.csv
+tensorflow.csv
+keras.csv
+incubator-mxnet.csv
+caffe.csv
+
